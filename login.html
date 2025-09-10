@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="demoStyle.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css " />
+  <link rel="stylesheet" href="./bootstrap/bootstrap-5.3.0/css/bootstrap.min.css" />
+  <script type="module" src="./bootstrap/bootstrap-5.3.0/js/bootstrap.bundle.js"></script>
+  <title>Login - FashionHolic</title>
+</head>
+
+<body>
+  <nav class="navbar bg-body-tertiary fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><img style="border-radius: 50%;height: 60px;width: 100%;" src="./FashionHolic.png" alt="icon" /></a>
+    </div>
+  </nav>
+
+  <div style="display: block; width: 50%; margin-top: 10%; margin-left: 25%;">
+    <form id="loginForm" onsubmit="return false;">
+      <h2>Login</h2><br>
+      <div class="mb-3">
+        <label for="loginEmail" class="form-label">Email Id</label>
+        <input type="email" class="form-control" id="loginEmail" name="email" required />
+      </div>
+      <div class="mb-3">
+        <label for="loginPassword" class="form-label">Password</label>
+        <input type="password" class="form-control" id="loginPassword" name="password" required />
+      </div>
+      <button type="submit" class="btn btn-primary">Login</button>
+      <p id="loginMessage" style="color: red; margin-top: 10px;"></p>
+    </form>
+    <p style="margin-top: 10px;">Don't have an account? <a href="signUp.html">Sign Up here</a></p>
+  </div>
+
+  <script>
+    document.getElementById('loginForm').addEventListener('submit', function () {
+      const email = document.getElementById('loginEmail').value;
+      const password = document.getElementById('loginPassword').value;
+      const users = JSON.parse(localStorage.getItem('fashionholicUsers') || '[]');
+      const user = users.find(u => u.email === email && u.password === password);
+      const messageEl = document.getElementById('loginMessage');
+      if (user) {
+        localStorage.setItem('fashionholicCurrentUser', JSON.stringify(user));
+        messageEl.style.color = 'green';
+        messageEl.textContent = 'Login successful! Redirecting...';
+        setTimeout(() => {
+          window.location.href = 'demo1.html';
+        }, 1500);
+      } else {
+        messageEl.style.color = 'red';
+        messageEl.textContent = 'Invalid email or password.';
+      }
+    });
+  </script>
+</body>
+
+</html>

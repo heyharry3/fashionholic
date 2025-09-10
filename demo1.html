@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="demoStyle.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css " />
+  <link rel="stylesheet" href="./bootstrap/bootstrap-5.3.0/css/bootstrap.min.css" />
+  <script type="module" src="./bootstrap/bootstrap-5.3.0/js/bootstrap.bundle.js"></script>
+  <title>FashionHolic</title>
+</head>
+
+<body>
+  <nav class="navbar bg-body-tertiary fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><img style="border-radius: 50%;height: 60px;width: 100%;" src="./FashionHolic.png" alt="icon" /></a>
+
+      <a href="login.html" class="nav-link d-none d-md-inline-block">
+        <i class="fa-solid fa-user"></i>
+      </a>
+      <a href="cart.html" class="nav-link d-none d-md-inline-block">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </a>
+      <!-- Profile link -->
+      <a href="login.html" id="profile-link" class=" d-sm-none">Login</a>
+
+      <form class="d-flex ms-auto" role="search" id="searchForm">
+        <input class="form-control me-2" type="search" id="searchInput" placeholder="Search" aria-label="Search" />
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+  <header>
+    <ul class="nav justify-content-center fixed-top1" style="background-color: rgb(248, 243, 236);">
+      <div class="dropdown">
+        <button class="dropbtn">Women western</button>
+        <div class="dropdown-content">
+          <a href="https://www.andindia.com/search?q=top+wear&lang=default">Top wear</a>
+          <a href="https://www.walmart.com/search?q=jeans+for+women">Jeans</a>
+          <a href="https://www.walmart.com/search?q=shorts">Shorts</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="dropbtn">Women Ethnic</button>
+        <div class="dropdown-content">
+          <a href="https://www.limeroad.com/search/sarees?f_ref=searchOnAutoCompleteNew&classification%5B%5D=.0.1116.1132&classification%5B%5D=.0.1116.1240.1242&classification%5B%5D=.0.11201863.11201864.11201896.11201907.11201986&product_id=autocompletenew&position=0">All Sarees</a>
+          <a href="https://www.limeroad.com/search/kurti">All Kurtis</a>
+          <a href="https://www.limeroad.com/search/All%20suits%20&%20Dress%20Materials">All suits & Dress Materials</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="dropbtn">Kids</button>
+        <div class="dropdown-content">
+          <a href="https://www.snapdeal.com/search?keyword=kids%20boy%20dresses&santizedKeyword=&catId=&categoryId=0&suggested=true&vertical=p&noOfResults=20&searchState=&clickSrc=suggested&lastKeyword=&prodCatId=&changeBackToAll=false&foundInAll=false&categoryIdSearched=&cityPageUrl=&categoryUrl=ALL&url=&utmContent=&dealDetail=&sort=rlvncy">Dresses</a>
+          <a href="https://shop.app/search/results?query=Rompers%20for%20baby">Rompers</a>
+          <a href="https://shop.app/search/results?query=all%20baby%20care%20">All Baby care</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="dropbtn">Beauty</button>
+        <div class="dropdown-content">
+          <a href="https://www.cultbeauty.com/search/?q=face+makeup">Face Makeup</a>
+          <a href="https://www.cultbeauty.com/search/?q=fyminin+hygine%27">Feminine Hygiene</a>
+          <a href="https://www.cultbeauty.com/search/?q=Deorant">Deodrants</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="dropbtn">Jewellary & Accessories</button>
+        <div class="dropdown-content">
+          <a href="https://www.zales.com/search?text=Ear%20rings&gbapi_org=st"> Earring </a>
+          <a href="https://www.zales.com/necklaces?icid=MEGA:NECK:LP">Necklaces</a>
+          <a href="http://zales.com/bracelets/new-arrival-bracelets/c/0111022016?icid=MEGA:NEW_CATEGORY:BRAC">Bracelets</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="dropbtn">Footwear</button>
+        <div class="dropdown-content">
+          <a href="https://footwearetc.com/collections/shop?q=formal+shoes+">Formal Shoes </a>
+          <a href="https://footwearetc.com/collections/shop?q=sports+shoes">Sport Shoes </a>
+          <a href="https://footwearetc.com/collections/shop?q=snikers">Snikers</a>
+        </div>
+      </div>
+    </ul>
+  </header>
+  <img src="./Offer.avif" class="img-fluid h-100" alt="coverPage" />
+  <hr />
+  <h3 style="text-align: center;font:italic;color: rgb(71, 66, 34);">Sale is Going On</h3>
+  <hr />
+  <div class="container">
+    <div class="sideBar" style="display: inline-block;">
+      <h3>Product for you</h3>
+      <p style="text-decoration: underline; font-weight: bold;font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+        Women Ethnic wear
+      </p>
+      <span style="text-decoration: underline;">showing 1000 products</span>
+      <ul style="display: inline-block;margin: 50px;margin-left: 10px;margin-bottom: 55px;">
+        <h4 style="text-decoration: underline;">Catagories</h4>
+        <li><input type="checkbox" id="check" />Kurtis</li>
+        <li><input type="checkbox" id="check" />Abaya</li>
+        <li><input type="checkbox" id="check" />Blouse</li>
+        <li><input type="checkbox" id="check" />Churidars</li>
+        <li><input type="checkbox" id="check" />Gowns</li>
+        <li><input type="checkbox" id="check" />Salwars</li>
+        <li><input type="checkbox" id="check" />Petticoats</li>
+        <li><input type="checkbox" id="check" />Sarees</li>
+        <li><input type="checkbox" id="check" />Lehanga</li>
+      </ul>
+  </div>
+  <div class="container2" id="productContainer">
+
+      <div class="card" data-product-id="kurti" data-product-name="Kurti" data-product-price="19.99">
+        <img src="product item/kurti.webp" alt="Kurti" style="width:100%" />
+        <h3>Kurti</h3>
+        <p class="price">$19.99</p>
+        <p>Some text about the Kurti.</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="card" data-product-id="jeans" data-product-name="Jeans" data-product-price="20.99">
+        <img src="product item/jeans.webp" alt="Denim Jeans" style="width:100%" />
+        <h3>Jeans</h3>
+        <p class="price">$20.99</p>
+        <p>Some text about the jeans..</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="card" data-product-id="lehnga" data-product-name="Lehnga" data-product-price="15.99">
+        <img src="product item/lehnga.webp" alt="Lehnga" style="width:100%" />
+        <h3>Lehnga</h3>
+        <p class="price">$15.99</p>
+        <p>Some text about the jeans..</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="card" data-product-id="shorts" data-product-name="Tailored Shorts" data-product-price="25">
+        <img src="product item/Shorts.webp" alt="Shorts" style="width:100%" />
+        <h3>Tailored Shorts</h3>
+        <p class="price">$25</p>
+        <p>Some text about the Shorts ..</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="card" data-product-id="shopping" data-product-name="Shopping" data-product-price="19.99">
+        <img src="product item/shopping.webp" alt="Shopping" style="width:100%" />
+        <h3>Shopping</h3>
+        <p class="price">$19.99</p>
+        <p>Some text about the product..</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="card" data-product-id="spring_blue" data-product-name="Spring Blue" data-product-price="29.99">
+        <img src="product item/Spring Blue.webp" alt="Spring Blue" style="width:100%" />
+        <h3>Spring Blue</h3>
+        <p class="price">$29.99</p>
+        <p>Some text about the Spring Blue..</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="card" data-product-id="sari" data-product-name="Tailored Sari" data-product-price="30.99">
+        <img src="product item/sari.webp" alt="Denim Jeans" style="width:100%" />
+        <h3>Tailored Sari</h3>
+        <p class="price">$30.99</p>
+        <p>Some text about the Sari..</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="card" data-product-id="tshirt" data-product-name="Tailored T-Shirt" data-product-price="19.99">
+        <img src="product item/T-shirt.webp" alt="T-Shirt " style="width:100%" />
+        <h3>Tailored T-Shirt</h3>
+        <p class="price">$19.99</p>
+        <p>Some text about the jeans..</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="card" data-product-id="denim" data-product-name="Denim for Winter" data-product-price="19.99">
+        <img src="product item/Denim.webp" alt="Denim " style="width:100%" />
+        <h1>Denim for Winter</h1>
+        <p class="price">$19.99</p>
+        <p>Some text about the Denim..</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="card" data-product-id="heels" data-product-name="Tailored Heels" data-product-price="21.99">
+        <img src="product item/Heel.webp" alt="Heels" style="width:100%" />
+        <h1>Tailored Heels</h1>
+        <p class="price">$21.99</p>
+        <p>Some text about the Heels..</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="card" data-product-id="new_fashion" data-product-name="Tailored Fashion" data-product-price="25.01">
+        <img src="product item/New fashion.webp" alt="New fashion" style="width:100%" />
+        <h1>Tailored Fashion</h1>
+        <p class="price">$25.01</p>
+        <p>Some text about the product..</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="card" data-product-id="tailored_jeans" data-product-name="Tailored Jeans" data-product-price="19.99">
+        <img src="product item/ite1.2.webp" alt="Denim Jeans" style="width:100%" />
+        <h1>Tailored Jeans</h1>
+        <p class="price">$19.99</p>
+        <p>Some text about the jeans..</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal for product details -->
+  <div id="productModal" class="modal" style="display:none; position: fixed; z-index: 1050; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.5);">
+    <div class="modal-content" style="background-color: #fefefe; margin: 10% auto; padding: 20px; border: 1px solid #888; width: 80%; max-width: 600px; position: relative;">
+      <span id="modalClose" style="color: #aaa; float: right; font-size: 28px; font-weight: bold; cursor: pointer;">&times;</span>
+      <h2 id="modalProductName"></h2>
+      <p id="modalProductDescription"></p>
+      <p><strong>Price: $<span id="modalProductPrice"></span></strong></p>
+      <h4>Available at:</h4>
+      <ul id="modalPurchaseOptions"></ul>
+      <button id="modalAddToCart" class="btn btn-primary">Add to Cart</button>
+    </div>
+  </div>
+
+  <script>
+    // Add to Cart functionality using localStorage
+    document.addEventListener('DOMContentLoaded', function () {
+      const cartKey = 'fashionholicCart';
+
+      function getCart() {
+        const cart = localStorage.getItem(cartKey);
+        return cart ? JSON.parse(cart) : [];
+      }
+
+      function saveCart(cart) {
+        localStorage.setItem(cartKey, JSON.stringify(cart));
+      }
+
+      function addToCart(product) {
+        const cart = getCart();
+        const existingProduct = cart.find(item => item.product_id === product.product_id);
+        if (existingProduct) {
+          existingProduct.quantity += 1;
+        } else {
+          product.quantity = 1;
+          cart.push(product);
+        }
+        saveCart(cart);
+        alert(`${product.product_name} added to cart.`);
+      }
+
+      // Product data with purchase options
+      const products = [
+        {
+          product_id: 'kurti',
+          product_name: 'Kurti',
+          product_price: 19.99,
+          description: 'Some text about the Kurti.',
+          purchaseOptions: [
+            { name: 'Limeroad', url: 'https://www.limeroad.com/search/kurti' }
+          ]
+        },
+        {
+          product_id: 'jeans',
+          product_name: 'Jeans',
+          product_price: 20.99,
+          description: 'Some text about the jeans..',
+          purchaseOptions: [
+            { name: 'Walmart', url: 'https://www.walmart.com/search?q=jeans+for+women' }
+          ]
+        },
+        {
+          product_id: 'lehnga',
+          product_name: 'Lehnga',
+          product_price: 15.99,
+          description: 'Some text about the jeans..',
+          purchaseOptions: [
+            { name: 'Amazon', url: 'https://www.amazon.com/s?k=lehnga' },
+            { name: 'Flipkart', url: 'https://www.flipkart.com/search?q=lehnga' },
+            { name: 'Shopkynah', url: 'https://shopkynah.com/en-in/collections/kynah-lehengas' }
+          ]
+        },
+        {
+          product_id: 'heels',
+          product_name: 'Tailored Heels',
+          product_price: 21.99,
+          description: 'Some text about the Heels..',
+          purchaseOptions: [
+            { name: 'Amazon', url: 'https://www.amazon.com/s?k=heels' },
+            { name: 'Flipkart', url: 'https://www.flipkart.com/search?q=heels' }
+          ]
+        },
+        {
+          product_id: 'shorts',
+          product_name: 'Tailored Shorts',
+          product_price: 25.00,
+          description: 'Some text about the Shorts ..',
+          purchaseOptions: [
+            { name: 'Walmart', url: 'https://www.walmart.com/search?q=shorts' }
+          ]
+        },
+        {
+          product_id: 'denim',
+          product_name: 'Denim for Winter',
+          product_price: 19.99,
+          description: 'Some text about the Denim..',
+          purchaseOptions: [
+            { name: 'Amazon', url: 'https://www.amazon.com/s?k=denim' },
+            { name: 'Flipkart', url: 'https://www.flipkart.com/search?q=denim' }
+          ]
+        },
+        {
+          product_id: 'sari',
+          product_name: 'Tailored Sari',
+          product_price: 30.99,
+          description: 'Some text about the Sari..',
+          purchaseOptions: [
+            { name: 'Limeroad', url: 'https://www.limeroad.com/search/sarees?f_ref=searchOnAutoCompleteNew&classification%5B%5D=.0.1116.1132&classification%5B%5D=.0.1116.1240.1242&classification%5B%5D=.0.11201863.11201864.11201896.11201907.11201986&product_id=autocompletenew&position=0' }
+          ]
+        }
+      ];
+
+      document.querySelectorAll('.add-to-cart-btn').forEach(button => {
+        button.addEventListener('click', function () {
+          const card = this.closest('.card');
+          const product = {
+            product_id: card.getAttribute('data-product-id'),
+            product_name: card.getAttribute('data-product-name'),
+            product_price: parseFloat(card.getAttribute('data-product-price'))
+          };
+          addToCart(product);
+        });
+      });
+
+      // Modal elements
+      const modal = document.getElementById('productModal');
+      const modalClose = document.getElementById('modalClose');
+      const modalProductName = document.getElementById('modalProductName');
+      const modalProductDescription = document.getElementById('modalProductDescription');
+      const modalProductPrice = document.getElementById('modalProductPrice');
+      const modalPurchaseOptions = document.getElementById('modalPurchaseOptions');
+      const modalAddToCart = document.getElementById('modalAddToCart');
+
+      let currentProduct = null;
+
+      function showModal(productId) {
+        currentProduct = products.find(p => p.product_id === productId);
+        if (!currentProduct) return;
+
+        modalProductName.textContent = currentProduct.product_name;
+        modalProductDescription.textContent = currentProduct.description;
+        modalProductPrice.textContent = currentProduct.product_price.toFixed(2);
+
+        modalPurchaseOptions.innerHTML = '';
+        currentProduct.purchaseOptions.forEach(option => {
+          const li = document.createElement('li');
+          const a = document.createElement('a');
+          a.href = option.url;
+          a.target = '_blank';
+          a.textContent = option.name;
+          li.appendChild(a);
+          modalPurchaseOptions.appendChild(li);
+        });
+
+        modal.style.display = 'block';
+      }
+
+      modalClose.onclick = function () {
+        modal.style.display = 'none';
+      };
+
+      window.onclick = function (event) {
+        if (event.target == modal) {
+          modal.style.display = 'none';
+        }
+      };
+
+      modalAddToCart.addEventListener('click', function () {
+        if (currentProduct) {
+          addToCart(currentProduct);
+          modal.style.display = 'none';
+        }
+      });
+
+      document.querySelectorAll('.card').forEach(card => {
+        card.addEventListener('click', function (e) {
+          if (e.target.classList.contains('add-to-cart-btn')) return;
+          const productId = this.getAttribute('data-product-id');
+          showModal(productId);
+        });
+      });
+
+      const searchForm = document.getElementById('searchForm');
+      const searchInput = document.getElementById('searchInput');
+      const productContainer = document.getElementById('productContainer');
+      const cards = productContainer.querySelectorAll('.card');
+
+      searchForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const query = searchInput.value.trim().toLowerCase();
+        let found = false;
+
+        cards.forEach(card => {
+          const name = card.getAttribute('data-product-name').toLowerCase();
+          const description = card.querySelector('p:nth-of-type(2)').textContent.toLowerCase();
+          if (name.includes(query) || description.includes(query)) {
+            card.style.display = '';
+            found = true;
+          } else {
+            card.style.display = 'none';
+          }
+        });
+
+        if (!found) {
+          productContainer.innerHTML = '<p style="text-align:center; width: 100%;">No products found matching your search.</p>';
+        }
+      });
+    });
+  </script>
+  <footer class="footer">
+    <div class="container text-center py-3">
+      <p>Alok Tiwari | Contact No: 9263808193</p>
+    </div>
+  </footer>
+</body>
+</html>

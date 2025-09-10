@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="demoStyle.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css " />
+  <link rel="stylesheet" href="./bootstrap/bootstrap-5.3.0/css/bootstrap.min.css" />
+  <script type="module" src="./bootstrap/bootstrap-5.3.0/js/bootstrap.bundle.js"></script>
+  <title>Sign Up - FashionHolic</title>
+</head>
+
+<body>
+  <nav class="navbar bg-body-tertiary fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><img style="border-radius: 50%;height: 60px;width: 100%;" src="./FashionHolic.png" alt="icon" /></a>
+    </div>
+  </nav>
+
+  <div style="display: block; width: 50%; margin-top: 10%; margin-left: 25%;">
+    <form id="signUpForm" onsubmit="return false;">
+      <h2>Sign Up</h2><br>
+      <div class="mb-3">
+        <label for="signUpName" class="form-label">Full Name</label>
+        <input type="text" class="form-control" id="signUpName" name="fullname" required />
+      </div>
+      <div class="mb-3">
+        <label for="signUpEmail" class="form-label">Email Id</label>
+        <input type="email" class="form-control" id="signUpEmail" name="email" required />
+      </div>
+      <div class="mb-3">
+        <label for="signUpMobile" class="form-label">Mobile No.</label>
+        <input type="text" class="form-control" id="signUpMobile" name="mobile" required />
+      </div>
+      <div class="mb-3">
+        <label for="signUpPassword" class="form-label">Password</label>
+        <input type="password" class="form-control" id="signUpPassword" name="password" required />
+      </div>
+      <div class="mb-3 form-check">
+        <input type="checkbox" class="form-check-input" id="termsCheck" name="terms" required />
+        <label class="form-check-label" for="termsCheck">I agree to the Terms & Conditions</label>
+      </div>
+      <button type="submit" class="btn btn-primary">Sign Up</button>
+      <p id="signUpMessage" style="margin-top: 10px;"></p>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById('signUpForm').addEventListener('submit', function () {
+      const fullname = document.getElementById('signUpName').value.trim();
+      const email = document.getElementById('signUpEmail').value.trim();
+      const mobile = document.getElementById('signUpMobile').value.trim();
+      const password = document.getElementById('signUpPassword').value;
+      const termsChecked = document.getElementById('termsCheck').checked;
+      const messageEl = document.getElementById('signUpMessage');
+
+      if (!termsChecked) {
+        messageEl.style.color = 'red';
+        messageEl.textContent = 'You must agree to the Terms & Conditions.';
+        return;
+      }
+
+      let users = JSON.parse(localStorage.getItem('fashionholicUsers') || '[]');
+      if (users.find(u => u.email === email)) {
+        messageEl.style.color = 'red';
+        messageEl.textContent = 'Email is already registered.';
+        return;
+      }
+
+      const newUser = { fullname, email, mobile, password };
+      users.push(newUser);
+      localStorage.setItem('fashionholicUsers', JSON.stringify(users));
+
+      messageEl.style.color = 'green';
+      messageEl.textContent = 'Sign up successful! Redirecting to login...';
+      setTimeout(() => {
+        window.location.href = 'login.html';
+      }, 1500);
+    });
+  </script>
+</body>
+
+</html>

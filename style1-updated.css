@@ -1,0 +1,165 @@
+/* Add this to your existing CSS file */
+
+/* Reset some basic styles */
+body {
+  margin-top: 60px;
+  font-family: Arial, sans-serif;
+  /* Animated gradient background */
+  background: linear-gradient(-45deg, #ee7752, #e73c7e, #23d5ab, #23a6d5);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+header {
+  border-bottom: 1px solid rgb(250,247,245,255);
+  padding: 10px 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000; /* make sure it's on top of other elements */
+  background-color: rgb(250,247,245,255); /* optional, add a background color to the header */
+  padding: 10px; /* optional, add some padding to the header */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* optional, add a shadow to the header */
+}
+
+nav .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+#logo1 img {
+  height: 50px;
+}
+
+#list {
+  display: flex;
+}
+
+#list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+#list ul li a {
+  color: rgb(46, 46, 46);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+#list ul li a:hover {
+  color: rgb(180, 180, 177);
+  background-color: rgba(180, 180, 177, 0.3);
+}
+
+.menu-list li {
+  color: #000;
+}
+
+#list ul li {
+  margin-left: 20px;
+}
+
+.menu {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.menu:hover {
+  cursor: pointer;
+  color: #d4d0d0; /* Change color on hover */
+  background-color: rgba(212, 208, 208, 0.4);
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+/* Styles for the banner section */
+#banner {
+  background-color: rgba(250,247,245,255);
+  padding: 20px;
+  transition: background-color 0.5s ease;
+}
+
+#banner:hover {
+  background-color: rgba(180, 180, 177, 0.5);
+}
+
+.banner {
+  margin-left: 240px;
+  margin-top: 10px;
+}
+
+.banner-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.text-content {
+  max-width: 50%;
+}
+
+.text-content h1,
+.text-content p {
+  text-align: left;
+  font-size: medium;
+}
+
+/* CSS */
+#button1 {
+  background-color: #a7a7a7;
+  border: 0 solid #2b2b2b;
+  box-sizing: border-box;
+  color: #000000;
+  display: flex;
+  font-family: ui-sans-serif, system-ui, -apple-system, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 1rem;
+  font-weight: 700;
+  justify-content: center;
+  line-height: 1.75rem;
+  padding: 0.75rem 1.65rem;
+  position: relative;
+  text-align: center;
+  text-decoration: none #000000 solid;
+  text-decoration-thickness: auto;
+  width: 100%;
+  max-width: 460px;
+  position: relative;
+  cursor: pointer;
+  transform: rotate(-2deg);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  transition: background-color 0.3s ease;
+}
+
+#button1:hover {
+  background-color: #8c8c8c;
+}
+
+button:focus {
+  outline: 0;
+  background-color: #6e6e6e;
+}
+
+/* rest of the existing styles unchanged */
